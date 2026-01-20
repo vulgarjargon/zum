@@ -1,0 +1,5 @@
+{
+  "name": "Recursive Zoom Infinity",
+  "description": "A hypnotic recursive zoom application where images evolve and loop infinitely into the center with customizable speed, rotation, and recording capabilities.",
+  "requestFramePermissions": []
+}
